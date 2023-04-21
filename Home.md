@@ -6,5 +6,5 @@
 ##### [Blocks](https://github.com/Modog500000/ScratchCraft/wiki/Blocks)
 Lists blocks and gives a quick overview.
 
-##### Getting Started
+##### [Getting Started](https://github.com/Modog500000/ScratchCraft/wiki/Getting-Started)
 Shows how to get started with ScratchCraft.
