@@ -1,2 +1,10 @@
 ![logo](https://github.com/Modog500000/ScratchCraft/blob/main/src/resources/scratchcraft.png?raw=true)
 ### Welcome to the ScratchCraft wiki!
+
+#### Table of Contents
+
+##### Blocks
+Lists blocks and gives a quick overview.
+
+##### Getting Started
+Shows how to get started with ScratchCraft.
